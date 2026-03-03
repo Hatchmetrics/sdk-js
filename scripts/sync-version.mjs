@@ -18,7 +18,7 @@ const pkg = JSON.parse(
 const version = pkg.version;
 
 const versionFile = resolve(root, "packages/core/src/version.ts");
-const content = `/** SDK version. Update on each release. */\nexport const SDK_VERSION = "${version}"\nexport const SDK_NAME = "core"\n`;
+const content = `/** Current SDK version. Sent with every request as \`x-hatchmetrics-sdk\` header. */\nexport const SDK_VERSION = "${version}"\n\n/** Package name used in SDK headers and warning messages. */\nexport const SDK_NAME = "${pkg.name}"\n`;
 
 writeFileSync(versionFile, content);
 console.log(`Synced SDK_VERSION to ${version}`);
