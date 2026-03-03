@@ -1,6 +1,6 @@
 {
   "name": "@hatchmetrics/browser",
-  "version": "0.1.0",
+  "version": "0.2.0",
   "description": "Hatchmetrics SDK for browsers — window error handlers, fetch interceptor",
   "type": "module",
   "main": "dist/index.cjs",
@@ -28,7 +28,7 @@
     "node": ">=20"
   },
   "dependencies": {
-    "@hatchmetrics/core": "0.1.0"
+    "@hatchmetrics/core": "0.2.0"
   },
   "peerDependencies": {
     "web-vitals": ">=3"
