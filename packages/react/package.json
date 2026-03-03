@@ -1,6 +1,6 @@
 {
   "name": "@hatchmetrics/react",
-  "version": "0.1.0",
+  "version": "0.2.0",
   "description": "Hatchmetrics React integration — provider, error boundary, hooks",
   "type": "module",
   "main": "dist/index.cjs",
@@ -28,7 +28,7 @@
     "node": ">=20"
   },
   "dependencies": {
-    "@hatchmetrics/browser": "0.1.0"
+    "@hatchmetrics/browser": "0.2.0"
   },
   "peerDependencies": {
     "react": ">=18",
