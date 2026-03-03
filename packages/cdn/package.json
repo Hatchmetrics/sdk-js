@@ -12,7 +12,7 @@
   "sideEffects": true,
   "repository": {
     "type": "git",
-    "url": "https://github.com/gethatchmetrics/hatchmetrics-js.git",
+    "url": "https://github.com/Hatchmetrics/sdk-js.git",
     "directory": "packages/cdn"
   },
   "license": "MIT",

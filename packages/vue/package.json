@@ -20,7 +20,7 @@
   "sideEffects": false,
   "repository": {
     "type": "git",
-    "url": "https://github.com/gethatchmetrics/hatchmetrics-js.git",
+    "url": "https://github.com/Hatchmetrics/sdk-js.git",
     "directory": "packages/vue"
   },
   "license": "MIT",
