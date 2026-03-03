@@ -1,0 +1,29 @@
+{
+  "name": "@hatchmetrics/cdn",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Hatchmetrics CDN bundle — UMD drop-in script tag",
+  "type": "module",
+  "main": "dist/index.umd.js",
+  "files": [
+    "dist",
+    "README.md"
+  ],
+  "sideEffects": true,
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/gethatchmetrics/hatchmetrics-js.git",
+    "directory": "packages/cdn"
+  },
+  "license": "MIT",
+  "engines": {
+    "node": ">=20"
+  },
+  "dependencies": {
+    "@hatchmetrics/browser": "0.1.0"
+  },
+  "scripts": {
+    "build": "tsup",
+    "dev": "tsup --watch"
+  }
+}

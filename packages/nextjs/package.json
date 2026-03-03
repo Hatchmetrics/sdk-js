@@ -1,0 +1,82 @@
+{
+  "name": "@hatchmetrics/nextjs",
+  "version": "0.1.0",
+  "description": "Hatchmetrics Next.js integration — automatic server/client instrumentation",
+  "type": "module",
+  "main": "dist/index.server.cjs",
+  "module": "dist/index.server.js",
+  "types": "dist/index.types.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/index.types.d.ts",
+      "edge-light": {
+        "import": "./dist/index.edge.js",
+        "require": "./dist/index.edge.cjs"
+      },
+      "worker": {
+        "import": "./dist/index.edge.js",
+        "require": "./dist/index.edge.cjs"
+      },
+      "node": {
+        "import": "./dist/index.server.js",
+        "require": "./dist/index.server.cjs"
+      },
+      "import": "./dist/index.server.js",
+      "require": "./dist/index.server.cjs"
+    },
+    "./client": {
+      "types": "./dist/index.client.d.ts",
+      "import": "./dist/index.client.js",
+      "require": "./dist/index.client.cjs"
+    },
+    "./universal": {
+      "types": "./dist/index.universal.d.ts",
+      "import": "./dist/index.universal.js",
+      "require": "./dist/index.universal.cjs"
+    },
+    "./config": {
+      "types": "./dist/config.d.ts",
+      "import": "./dist/config.js",
+      "require": "./dist/config.cjs"
+    }
+  },
+  "files": [
+    "dist",
+    "README.md"
+  ],
+  "sideEffects": false,
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/gethatchmetrics/hatchmetrics-js.git",
+    "directory": "packages/nextjs"
+  },
+  "license": "MIT",
+  "engines": {
+    "node": ">=20"
+  },
+  "dependencies": {
+    "@hatchmetrics/core": "0.1.0",
+    "@hatchmetrics/node": "0.1.0",
+    "@hatchmetrics/react": "0.1.0",
+    "server-only": "^0.0.1"
+  },
+  "peerDependencies": {
+    "@vercel/functions": ">=1",
+    "next": ">=15",
+    "react": ">=18",
+    "react-dom": ">=18"
+  },
+  "peerDependenciesMeta": {
+    "@vercel/functions": {
+      "optional": true
+    }
+  },
+  "devDependencies": {
+    "@vercel/functions": "^1.0.0"
+  },
+  "scripts": {
+    "prebuild": "rm -rf dist",
+    "build": "tsup",
+    "dev": "tsup --watch"
+  }
+}

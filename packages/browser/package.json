@@ -1,0 +1,45 @@
+{
+  "name": "@hatchmetrics/browser",
+  "version": "0.1.0",
+  "description": "Hatchmetrics SDK for browsers — window error handlers, fetch interceptor",
+  "type": "module",
+  "main": "dist/index.cjs",
+  "module": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.js",
+      "require": "./dist/index.cjs"
+    }
+  },
+  "files": [
+    "dist",
+    "README.md"
+  ],
+  "sideEffects": false,
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/gethatchmetrics/hatchmetrics-js.git",
+    "directory": "packages/browser"
+  },
+  "license": "MIT",
+  "engines": {
+    "node": ">=20"
+  },
+  "dependencies": {
+    "@hatchmetrics/core": "0.1.0"
+  },
+  "peerDependencies": {
+    "web-vitals": ">=3"
+  },
+  "peerDependenciesMeta": {
+    "web-vitals": {
+      "optional": true
+    }
+  },
+  "scripts": {
+    "build": "tsup",
+    "dev": "tsup --watch"
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "$schema": "https://unpkg.com/@changesets/config@3.1.1/schema.json",
+  "changelog": "@changesets/cli/changelog",
+  "commit": false,
+  "fixed": [
+    [
+      "@hatchmetrics/core",
+      "@hatchmetrics/browser",
+      "@hatchmetrics/node",
+      "@hatchmetrics/react",
+      "@hatchmetrics/nextjs",
+      "@hatchmetrics/vue",
+      "@hatchmetrics/cdn"
+    ]
+  ],
+  "access": "public",
+  "baseBranch": "main",
+  "updateInternalDependencies": "patch"
+}
