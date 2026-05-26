@@ -72,7 +72,7 @@
     }
   },
   "devDependencies": {
-    "@vercel/functions": "^1.0.0"
+    "@vercel/functions": "^3.6.0"
   },
   "scripts": {
     "prebuild": "rm -rf dist",
